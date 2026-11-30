@@ -1,0 +1,41 @@
+WEBVTT
+
+1
+00:00:00.100 --> 00:00:02.950
+Code Auditor. Scan, apply a suggested fix,
+and review what remains.
+
+2
+00:00:03.029 --> 00:00:04.245
+Choose Scan Code.
+
+3
+00:00:04.445 --> 00:00:06.727
+This sample produces fifteen findings.
+
+4
+00:00:06.927 --> 00:00:09.615
+The preview waits until you choose Auto Fix.
+
+5
+00:00:10.565 --> 00:00:11.824
+Choose Auto Fix.
+
+6
+00:00:12.024 --> 00:00:16.248
+The scanner applies six changes, then scans
+the updated code again.
+
+7
+00:00:17.198 --> 00:00:21.273
+The result shows six changes and nine
+findings still needing review.
+
+8
+00:00:21.473 --> 00:00:24.865
+Syntax passes, but this does not prove the
+program works.
+
+9
+00:00:25.065 --> 00:00:27.475
+HTML previews show appearance only.

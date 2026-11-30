@@ -1,0 +1,152 @@
+{
+  "pages": [
+    {
+      "path": "/",
+      "name": "Portfolio homepage",
+      "contains": [
+        "I build tools for",
+        "GC Field Estimator"
+      ]
+    },
+    {
+      "path": "/evidence.html",
+      "name": "Portfolio project evidence",
+      "contains": [
+        "See the actual work."
+      ]
+    },
+    {
+      "path": "/JAY_HEFFLEY_RESUME.html",
+      "name": "Portfolio résumé",
+      "contains": [
+        "Jay Kenee Heffley"
+      ]
+    },
+    {
+      "path": "/projects/gc-field-estimator.html",
+      "name": "GC Field Estimator README",
+      "contains": [
+        "GC Field Estimator",
+        "Where to start"
+      ]
+    },
+    {
+      "path": "/projects/hollowmouth-house.html",
+      "name": "Hollowmouth House README",
+      "contains": [
+        "Hollowmouth House",
+        "Where to start"
+      ]
+    },
+    {
+      "path": "/projects/code-auditor.html",
+      "name": "Code Auditor README",
+      "contains": [
+        "Code Auditor",
+        "Where to start"
+      ]
+    },
+    {
+      "path": "/projects/psychbot.html",
+      "name": "PsychBot README",
+      "contains": [
+        "PsychBot",
+        "Where to start"
+      ]
+    },
+    {
+      "path": "/projects/gc-room-evaluator.html",
+      "name": "GC Room Evaluator README",
+      "contains": [
+        "GC Room Evaluator",
+        "Where to start"
+      ]
+    },
+    {
+      "path": "/projects/suno-producer.html",
+      "name": "Suno Producer README",
+      "contains": [
+        "Suno Producer",
+        "Where to start"
+      ]
+    },
+    {
+      "path": "/projects/flooring-helper.html",
+      "name": "Flooring Helper README",
+      "contains": [
+        "Flooring Helper",
+        "Where to start"
+      ]
+    },
+    {
+      "path": "/projects/joker-command-center.html",
+      "name": "Joker Command Center README",
+      "contains": [
+        "Joker Command Center",
+        "Where to start"
+      ]
+    },
+    {
+      "path": "/projects/hollowmouth-studios.html",
+      "name": "Hollowmouth Studios README",
+      "contains": [
+        "Hollowmouth Studios",
+        "Where to start"
+      ]
+    },
+    {
+      "path": "/projects/country-info-card.html",
+      "name": "Country Info Card README",
+      "contains": [
+        "Country Info Card",
+        "Where to start"
+      ]
+    },
+    {
+      "path": "/projects/usage-dashboard.html",
+      "name": "Usage & Site Health Dashboard README",
+      "contains": [
+        "Usage & Site Health Dashboard",
+        "Where to start"
+      ]
+    },
+    {
+      "path": "/projects/file-organizer.html",
+      "name": "Local File Organizer README",
+      "contains": [
+        "Local File Organizer",
+        "Where to start"
+      ]
+    },
+    {
+      "path": "/projects/portfolio.html",
+      "name": "This Portfolio README",
+      "contains": [
+        "This Portfolio",
+        "Where to start"
+      ]
+    }
+  ],
+  "videos": [
+    {
+      "path": "/media/gc-field-estimator.mp4",
+      "name": "Portfolio · GC Field Estimator video"
+    },
+    {
+      "path": "/media/hollowmouth-house.mp4",
+      "name": "Portfolio · Hollowmouth House video"
+    },
+    {
+      "path": "/media/code-auditor.mp4",
+      "name": "Portfolio · Code Auditor video"
+    },
+    {
+      "path": "/media/psychbot.mp4",
+      "name": "Portfolio · PsychBot video"
+    },
+    {
+      "path": "/media/suno-producer.mp4",
+      "name": "Portfolio · Suno Producer video"
+    }
+  ]
+}
