@@ -1,0 +1,83 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:04.900
+Open the Mac app in a separate demo session. No
+personal notes or saved chats are used.
+
+2
+00:00:04.900 --> 00:00:10.100
+Ask for one short sentence about a cozy reading
+nook.
+
+3
+00:00:10.100 --> 00:00:16.100
+The local model returns a description. Network
+speech is off in this recording.
+
+4
+00:00:16.100 --> 00:00:19.900
+Save the conversation as a text file, then start
+a blank session.
+
+5
+00:00:19.900 --> 00:00:25.100
+Load Session brings the saved example back. The
+test file was written and opened locally.
+
+6
+00:00:25.100 --> 00:00:33.500
+All three prompts got replies. The app kept
+responding, but it missed both one-word
+instructions.
+
+7
+00:00:33.500 --> 00:00:39.200
+[Brook ambience] Choose Babbling Brook and start
+the timer. The playing track is from the app’s
+bundled recording.
+
+8
+00:00:39.200 --> 00:00:42.500
+Pause temporarily silences the brook.
+
+9
+00:00:42.500 --> 00:00:45.700
+[Brook ambience] Resume continues the same brook
+ambience.
+
+10
+00:00:45.700 --> 00:00:49.200
+Stop ends the session. Educational and relaxation
+use only.
+
+11
+00:00:49.233 --> 00:00:54.733
+Widget stress check. Real interface with a simulated slow local model.
+
+12
+00:00:54.733 --> 00:01:00.233
+Twenty repeat submits while busy created no second request.
+The draft was kept.
+
+13
+00:01:00.233 --> 00:01:05.733
+A simulated model failure restored the draft and re-enabled Send.
+
+14
+00:01:05.800 --> 00:01:12.267
+Psychology stress test: twelve fictional questions across six topics.
+
+15
+00:01:12.267 --> 00:01:18.767
+The original model handled several facts and boundaries.
+Some answers were too long or needed clearer caveats.
+
+16
+00:01:18.767 --> 00:01:25.267
+The original crisis reply had no specific next step and implied a capability it does not have.
+
+17
+00:01:25.267 --> 00:01:31.700
+The preview routes the explicit crisis case to human help.
+This is a targeted software check, not clinical validation.

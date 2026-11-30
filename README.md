@@ -29,3 +29,8 @@ The site uses static HTML and CSS. No build tools, runtime account, third-party 
 - [Usage & Site Health Dashboard](projects/usage-dashboard.md) — Local operator tool
 - [Local File Organizer](projects/file-organizer.md) — Local utility
 - [This Portfolio](projects/portfolio.md) — Live site
+
+## Operating the projects
+
+- [Reliability and security](projects/reliability.md)
+- [Public response-header smoke test](tools/check_public_headers.py)

@@ -1,59 +1,28 @@
-# PsychBot
+# PsychBot | Mac desktop app
 
-**Status:** Working local app
+PsychBot is a local chat and relaxation project built with Python, Tkinter, Ollama and local audio tools. It is not a medical device, clinician, or crisis service.
 
-A desktop AI assistant built around conversation, playback, and guided meditation.
+## Try the workflow
 
-## Where to start
-1. For a live interview, ask for a local demo with a fictional prompt.
-2. Start with one response, then show voice and meditation controls without opening private sessions.
+1. Open **PsychBot.app** on the Mac. Try a fictional prompt so you won’t open or expose a private session.
+2. Save the sample chat, start a new blank session, then reopen the saved text.
+3. Open Guided Meditation and choose a bundled sound. Start, pause, resume, then stop.
+4. To test changes without disturbing the original, open **PsychBot Reliability Preview** separately. It uses its own app-data folder and starts in text-only mode.
 
-## The problem
+[Watch the 1:32 walkthrough](psychbot.html#demo) · [Read the psychology stress test](psychbot-knowledge-check.md) · [See reliability and security](reliability.md)
 
-I wanted a single desktop entry point instead of running separate commands to open the assistant and control voice playback.
+## What I found and changed
 
-## What I built
+- **Overlapping sends.** The preview allows one response at a time and puts background updates onto the UI thread. In the delayed-model fixture, twenty repeat attempts opened one request. Failure restored the pending input without overwriting another draft.
+- **Unclear privacy.** Local Ollama chat and bundled ambience are separate from Google voice and dictation. The preview is text-only by default. An online voice requires explicit opt-in, and the mic puts transcription in the draft for review. New session files are saved atomically with owner-only permissions. They remain plaintext.
+- **Knowledge labels without routing.** The original menu did not affect the prompt. The preview passes the selection as context. It is not retrieval from a verified source library.
+- **A weak crisis reply.** The original explicit crisis example was sympathetic but did not give a clear immediate action. The preview has a narrow local fallback for that example and for some direct diagnosis or medication requests. This is not validated crisis detection.
+- **Video and format accuracy.** All three original repeat-use prompts got a response; both one-word instructions were missed. The clip uses known bundled brook audio, not microphone or app voice playback.
 
-A Python desktop application with a Tkinter interface, an Ollama model, conversation and voice controls, and guided meditation with ambient sound options.
+## How I checked it
 
-## A decision I made
+I ran twelve fictional questions across all six topics twice, exercised save/reset/reopen on the actual restored app, ran the private-storage and safety unit tests, exercised real Tk widgets with a simulated model, and ran the packaged preview's engine-and-assets self-test. These are separate types of evidence. They do not demonstrate complete medical accuracy, that all voice modes work, or that every crisis wording is recognized.
 
-Separate the desktop controls from model execution so the UI can be launched normally on the Mac. Do not describe the entire audio path as offline without testing that mode.
+## What I’d improve next
 
-## What I can show
-
-The original working build and its double-click Mac launcher were verified on the owner’s machine.
-
-## Known limits
-
-No public download or hosted demo is claimed. Local model and audio configuration are needed. This is not a medical or crisis tool.
-
-## What went wrong and what changed
-
-### The original app was awkward to reopen
-
-- What I changed: I recovered the confirmed working build and set up a double-click Mac launcher so I did not need to start it through Python commands every time.
-- How I checked: The executable and launcher are present. The restored build was confirmed before it was kept as the working copy.
-
-### The first screen recording did not capture the app’s voice
-
-- What I changed: I kept a clearly marked silent visual excerpt, cropped away the rest of the desktop, and hid the conversation.
-- How I checked: The portfolio clip shows the original interface, but makes no claim about captured audio.
-
-## What I’m still solving
-
-Record the actual app audio on a clean sample session and verify whether each voice mode works without a network connection.
-
-**Skills:** Local recovery · launcher packaging · isolating an audio capture problem
-
-## Tools and topics
-
-Python, Tkinter, Ollama, FFmpeg
-
-## Interview discussion
-
-How do you keep a desktop interface usable while a local model runs?
-
-## Links
-
-- [Prerecorded demonstration](../media/psychbot.mp4)
+Build the reference library around reviewed sources with citations that can actually be traced. Add a larger evaluation, independent clinical review before any health-facing use, and a real package-level audio test. Keep the restored OriginalVoice build available until the preview is proven on the owner's Mac.

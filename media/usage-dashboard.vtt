@@ -1,0 +1,33 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:08.233
+I built this dashboard to answer two questions: can someone open the page, and is the video there when they press play?
+
+2
+00:00:08.233 --> 00:00:16.500
+For the page, a successful response must contain the expected project text. A generic error page doesn’t count.
+
+3
+00:00:16.500 --> 00:00:24.433
+The MP4 check looks for real video bytes. The streaming check also samples the first and last pieces.
+
+4
+00:00:24.433 --> 00:00:32.700
+Here’s a simulated missing video. The website is still working. One miss raises a recheck, not an outage alert.
+
+5
+00:00:32.700 --> 00:00:41.567
+When the failure repeats on a working connection, the test records one outage alert. Another failure doesn’t send a duplicate.
+
+6
+00:00:41.567 --> 00:00:49.333
+When the video returns, the test records one recovery alert. This demo does not send notifications.
+
+7
+00:00:49.333 --> 00:00:58.200
+If the Mac loses its own connection, it can’t tell whether the site is down. The dashboard marks the result not verified.
+
+8
+00:00:58.200 --> 00:01:07.300
+An old green result becomes stale. These checks show what was reachable; they don’t exercise every feature or play the whole video.

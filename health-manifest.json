@@ -125,6 +125,14 @@
         "This Portfolio",
         "Where to start"
       ]
+    },
+    {
+      "path": "/projects/reliability.html",
+      "name": "Portfolio reliability and security",
+      "contains": [
+        "Keeping the sites available",
+        "What I changed and checked"
+      ]
     }
   ],
   "videos": [
@@ -141,12 +149,16 @@
       "name": "Portfolio · Code Auditor video"
     },
     {
-      "path": "/media/psychbot.mp4",
+      "path": "/media/psychbot-walkthrough.mp4",
       "name": "Portfolio · PsychBot video"
     },
     {
       "path": "/media/suno-producer.mp4",
       "name": "Portfolio · Suno Producer video"
+    },
+    {
+      "path": "/media/usage-dashboard.mp4",
+      "name": "Portfolio · Usage & Site Health Dashboard video"
     }
   ]
 }

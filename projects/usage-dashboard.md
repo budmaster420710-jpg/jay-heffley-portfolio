@@ -53,3 +53,7 @@ macOS automation, HTTP checks, Operational monitoring
 ## Interview discussion
 
 How do you tell the difference between a bad release, a slow host, and a Mac without Internet?
+
+## Watch the workflow
+
+[Record and transcript](usage-dashboard.html#demo) · [Reliability and security notes](reliability.md). The recording uses actual public checks followed by labeled simulations. The Mac checks every 30 minutes while awake, signed in, and online.
