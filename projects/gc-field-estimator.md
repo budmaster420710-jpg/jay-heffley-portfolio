@@ -9,9 +9,9 @@ Turn a job measurement into a material list and a customer-ready quote while you
 2. In Measure, choose Drywall and enter a fictional area or follow the photo example.
 3. Add work, check the material prices, then preview the PDF. Use a fictional job if you are just trying it.
 
-## The problem
+## Why I built it
 
-On job sites, measurements can end up on scraps of paper and the actual quote gets written hours later. I wanted one workflow for the measurement, quantities, labor and customer handoff.
+I started building GC Field Estimator on a jobsite and have used it on my own jobs since day one. It grew out of Flooring Helper. Using that first tool on real work showed me that calculating what to buy was only one part of getting a job ready. I needed measurements, materials, labor and a quote I could actually send.
 
 ## What I built
 
@@ -23,7 +23,7 @@ Keep jobs in the browser so the workflow does not depend on a login or a network
 
 ## What I can show
 
-I exercised the current workflow on the two hosted versions. The prerecorded walkthrough uses the real app and a sample drywall job. A saved test quote’s PDF and accountant CSV matched the same total.
+I use the estimator on my own jobs. Separately, the prerecorded walkthrough shows a sample drywall estimate in the real app. The PDF and accountant CSV both totaled $135.95 on that sample; it is a test result, not a measure of time saved.
 
 ## Known limits
 
@@ -48,7 +48,7 @@ Photo measurements are approximate and should be checked in the field. Checked m
 
 ## What I’m still solving
 
-I still need to test Print / Save PDF from an actual iPhone Home Screen install, not just a narrow desktop browser. Retailer pricing and checkout are not connected. Direct LiDAR scanning is in a separate iOS prototype.
+Using the app in the field showed me which steps still send me out of it: re-entering measurements and looking up material prices and stock. Compatible single-room RoomPlan file import works today. I’m working on direct LiDAR capture and AR measurement, and pursuing retailer-approved, store-specific pricing and availability. Cart handoff for pickup would come later if approved. Native capture, retailer APIs and ordering are not live. I also still need to verify PDF printing from an installed iPhone Home Screen app.
 
 **Skills:** Regression testing · PDF/CSV reconciliation · browser media debugging
 

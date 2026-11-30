@@ -2,6 +2,10 @@
 
 PsychBot is a local chat and relaxation project built with Python, Tkinter, Ollama and local audio tools. It is not a medical device, clinician, or crisis service.
 
+## Why I built it
+
+I started PsychBot because I wanted a low-cost way to ask psychology questions, learn about managing anger, and reflect on my own time. What began as something I needed for myself became a desktop project that let me test where a local model helps and where it gives answers I would not trust. It is an educational and relaxation tool, not therapy, diagnosis, or crisis care.
+
 ## Try the workflow
 
 1. Open **PsychBot.app** on the Mac. Try a fictional prompt so you won’t open or expose a private session.

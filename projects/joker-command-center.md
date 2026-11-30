@@ -8,9 +8,9 @@ A local workspace for coordinating AI-assisted tasks and reviewing what each ste
 1. Read the design notes.
 2. For an interview, show a reversible example using dummy inputs and talk through its review points.
 
-## The problem
+## Why I built it
 
-Longer automation tasks get hard to follow when one script tries to do everything and does not explain what happened.
+I wanted a controller for the language models I use on my Mac. I wanted help with coding and organizing files, but I didn't want a model deciding on its own what to run or move. The point of Joker Command Center is to make each proposed step visible, reviewable and easier to stop.
 
 ## What I built
 

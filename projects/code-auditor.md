@@ -9,9 +9,9 @@ A developer-facing interface for inspecting source code and reviewing diagnostic
 2. Look at the analysis controls and report layout.
 3. Use only fictional or public source if you choose to try the live interface.
 
-## The problem
+## Why I built it
 
-When adopting or revisiting unfamiliar code, it helps to start with a readable view of possible problems instead of a pile of unrelated tool output.
+I kept hearing that AI-generated code needed a serious review before anyone used it. I wanted the same standard for my own handwritten code, AI-assisted code and code someone asked me to help debug. I built Code Auditor to get a readable set of findings I could investigate, not a green light to ship.
 
 ## What I built
 

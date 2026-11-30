@@ -8,9 +8,9 @@ A music-writing workspace for developing a song idea into structured lyrics and 
 1. Review the project notes and, if available, the recording identified as an earlier build.
 2. For a technical walkthrough, use a new fictional song rather than private drafts.
 
-## The problem
+## Why I built it
 
-Lyrics, instrumentation and production instructions can get scattered across a chat, notes file and music tool.
+I built Suno Producer because I kept struggling to get song sections, meta tags and atmosphere to carry the idea I had in my head. I wanted the lyrics, structure and production notes in one place so I could change one thing and hear what it did instead of rebuilding the whole prompt.
 
 ## What I built
 

@@ -14,6 +14,12 @@ From the portfolio root, run `python3 -m http.server 8080` and open `http://127.
 
 The site uses static HTML and CSS. No build tools, runtime account, third-party player or frontend framework is required. Keep future photos and videos optimized, use captions and a written transcript or visual description, and do not include personal data or private source material.
 
+## Start here
+
+- [GC Field Estimator](projects/gc-field-estimator.html): started on a jobsite and built up through field use.
+- [PsychBot](projects/psychbot.html): the working local app and its reliability tests.
+- [Site health monitor](projects/usage-dashboard.html): checking sites and videos independently, with free-tier usage tracked separately.
+
 ## Project READMEs
 
 - [GC Field Estimator](projects/gc-field-estimator.md) — Live app
@@ -28,6 +34,7 @@ The site uses static HTML and CSS. No build tools, runtime account, third-party 
 - [Country Info Card](projects/country-info-card.md) — Coursework
 - [Usage & Site Health Dashboard](projects/usage-dashboard.md) — Local operator tool
 - [Local File Organizer](projects/file-organizer.md) — Local utility
+- [BookDetective](projects/bookdetective.md) — Live app; import fix in progress
 - [This Portfolio](projects/portfolio.md) — Live site
 
 ## Operating the projects

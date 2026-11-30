@@ -8,9 +8,9 @@ One place on my Mac to check hosted services, usage limits, and whether public p
 1. Review what is measured on this project page.
 2. For a demo, use synthetic status data rather than opening real account records.
 
-## The problem
+## Why I built it
 
-Keeping several small web projects running means checking more than which dashboard says “deployed.” A page can load while its video is broken.
+I built the health monitor so I could tell when one of my sites or videos went down without opening each site to check. A page can load while the video it points to is broken, so those checks are separate. I also put free-tier usage in the dashboard so checking quotas doesn't mean visiting every provider.
 
 ## What I built
 

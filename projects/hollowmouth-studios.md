@@ -8,9 +8,9 @@ Turn a written world into character and animation assets for a pilot concept.
 1. Read the project page for its production scope.
 2. Open the companion website for the published creative context.
 
-## The problem
+## Why I built it
 
-Story material needs consistent character designs and repeatable production checkpoints before it can become an animation.
+I’m adapting my Hollowmouth book into scripts for an animated series and using Blender to build the characters. I’m working toward a repeatable path from character designs and scenes to a short pilot. It’s production in progress, not a released series.
 
 ## What I built
 

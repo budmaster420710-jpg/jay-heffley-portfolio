@@ -8,9 +8,9 @@ An earlier estimating experiment focused on turning flooring measurements into a
 1. Read the prototype notes.
 2. To try the current related workflow, open GC Field Estimator, choose Flooring and use a fictional measurement.
 
-## The problem
+## Why I built it
 
-Floor measurements and the quantity to buy are different once coverage, waste and packaging are involved.
+Flooring Helper is where GC Field Estimator started. I wanted to turn floor measurements into how much material to buy, including waste and package size. Using it in the field showed me it did not cover enough of the job, so I kept what worked and expanded into a tool for the whole estimate. [See what Flooring Helper became](gc-field-estimator.html).
 
 ## What I built
 

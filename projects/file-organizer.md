@@ -8,9 +8,9 @@ Review proposed changes before organizing files on a working Mac.
 1. Start with a disposable sample folder.
 2. For an interview, show the proposed plan and how someone checks it before accepting changes.
 
-## The problem
+## Why I built it
 
-A large Downloads folder needs sorting, but an automatic cleanup should not treat every old or similarly named file as safe to remove.
+I built this because my own Mac files get messy. I needed a way to see what would move, where it would go and what I should leave alone before doing anything to the real folders.
 
 ## What I built
 

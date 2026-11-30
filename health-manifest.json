@@ -133,6 +133,14 @@
         "Keeping the sites available",
         "What I changed and checked"
       ]
+    },
+    {
+      "path": "/projects/bookdetective.html",
+      "name": "BookDetective project story",
+      "contains": [
+        "BookDetective",
+        "import fix in progress"
+      ]
     }
   ],
   "videos": [
