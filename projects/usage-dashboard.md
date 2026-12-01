@@ -55,3 +55,7 @@ macOS automation, HTTP checks, Operational monitoring
 ## Watch the workflow
 
 [Record and transcript](usage-dashboard.html#demo) · [Reliability and security notes](reliability.md). The recording uses actual public checks followed by labeled simulations. The Mac checks every 30 minutes while awake, signed in, and online.
+
+## Security debugging walkthrough
+
+[Watch the 2:28 walkthrough or read the transcript](usage-dashboard.html#security-walkthrough). The recording shows real before-and-after checks for public security headers, two local Worker dependency updates, and the Mac application firewall. It uses edited check output and Michael narration. The walkthrough does not claim that a Worker was deployed or that individual attack logs were inspected.

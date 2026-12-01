@@ -167,6 +167,10 @@
     {
       "path": "/media/usage-dashboard.mp4",
       "name": "Portfolio · Usage & Site Health Dashboard video"
+    },
+    {
+      "path": "/media/security-debugging-walkthrough.mp4",
+      "name": "Portfolio · Security debugging walkthrough"
     }
   ]
 }
