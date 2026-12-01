@@ -1,12 +1,17 @@
 # Country Info Card
 
+## Start here
+
+Read the simulated search test and follow what changes when the request fails. [View the project page](country-info-card.html).
+
+## Why I built it
+
+I built this coursework exercise to practice taking an API response and turning it into something readable.
+
 **Status:** Coursework
 
 A small browser exercise that turns API data into a readable country information card.
 
-## Where to start
-1. Review the project description.
-2. For an interview, explain the flow from user input, to fetch, to the final card and possible error state.
 
 ## The problem
 
@@ -44,7 +49,3 @@ Show a visible error or retry message when the network request fails. Right now 
 ## Tools and topics
 
 JavaScript, Fetch, JSON, HTML/CSS
-
-## Interview discussion
-
-What should the page show when the request returns no result?

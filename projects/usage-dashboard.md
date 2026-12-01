@@ -1,12 +1,13 @@
 # Usage & Site Health Dashboard
 
+## Start here
+
+Watch the normal dashboard first. The recording labels the simulated outage and recovery. [View the project page](usage-dashboard.html).
+
 **Status:** Local operator tool
 
 One place on my Mac to check hosted services, usage limits, and whether public pages and videos are reachable.
 
-## Where to start
-1. Review what is measured on this project page.
-2. For a demo, use synthetic status data rather than opening real account records.
 
 ## Why I built it
 
@@ -50,9 +51,6 @@ Recheck the newly published pages from the monitor and keep uptime separate from
 
 macOS automation, HTTP checks, Operational monitoring
 
-## Interview discussion
-
-How do you tell the difference between a bad release, a slow host, and a Mac without Internet?
 
 ## Watch the workflow
 

@@ -1,12 +1,17 @@
 # GC Room Evaluator
 
+## Start here
+
+Watch the room options near the end of the estimator recording. That shows the web import, not a native scan. [View the project page](gc-room-evaluator.html).
+
+## Why I built it
+
+I want room measurements in the estimator without typing them in twice or replacing the methods that already work on my phone.
+
 **Status:** iOS source prototype
 
 An experiment in scanning a room and carrying the measurements into the estimator without retyping them.
 
-## Where to start
-1. Watch the room options at the end of the estimator walkthrough for the current web workflow.
-2. The native prototype needs Xcode and a compatible device for real scanning tests.
 
 ## The problem
 
@@ -45,9 +50,6 @@ Run the native build on LiDAR hardware, compare rectangular and irregular rooms 
 
 Swift, Apple RoomPlan, Native-to-web handoff
 
-## Interview discussion
-
-How do you add optional hardware features without breaking the ordinary workflow?
 
 ## Links
 

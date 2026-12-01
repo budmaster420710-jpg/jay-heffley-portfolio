@@ -1,13 +1,13 @@
 # GC Field Estimator
 
+## Start here
+
+Watch the sample drywall job, then read why the draft and final quote behave differently. [View the project page](gc-field-estimator.html).
+
 **Status:** Live app
 
 Turn a job measurement into a material list and a customer-ready quote while you’re still on site.
 
-## Where to start
-1. Open the live app or watch the recorded walkthrough below.
-2. In Measure, choose Drywall and enter a fictional area or follow the photo example.
-3. Add work, check the material prices, then preview the PDF. Use a fictional job if you are just trying it.
 
 ## Why I built it
 
@@ -56,9 +56,6 @@ Using the app in the field showed me which steps still send me out of it: re-ent
 
 JavaScript, PWA / service worker, Browser storage, Cloudflare Pages, Render
 
-## Interview discussion
-
-What should happen when someone presses “send” before all prices are entered?
 
 ## Links
 

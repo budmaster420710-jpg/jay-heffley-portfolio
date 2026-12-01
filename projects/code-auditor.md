@@ -1,13 +1,13 @@
 # Code Auditor
 
+## Start here
+
+Watch the interface and read the unchanged-code case. Use harmless sample code only. [View the project page](code-auditor.html).
+
 **Status:** Published interface
 
 A developer-facing interface for inspecting source code and reviewing diagnostic findings.
 
-## Where to start
-1. Open the published project or watch the recording.
-2. Look at the analysis controls and report layout.
-3. Use only fictional or public source if you choose to try the live interface.
 
 ## Why I built it
 
@@ -51,9 +51,6 @@ Verify the current release end to end using harmless sample code, compare report
 
 Web interface, Defensive code review, Render
 
-## Interview discussion
-
-How would you present findings so people know what to verify first?
 
 ## Links
 

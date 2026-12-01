@@ -1,12 +1,13 @@
 # Local File Organizer
 
+## Start here
+
+Read the four disposable-file checks. No personal folder or file listing is needed. [View the project page](file-organizer.html).
+
 **Status:** Local utility
 
 Review proposed changes before organizing files on a working Mac.
 
-## Where to start
-1. Start with a disposable sample folder.
-2. For an interview, show the proposed plan and how someone checks it before accepting changes.
 
 ## Why I built it
 
@@ -44,7 +45,3 @@ Test similarly named files with different contents and verify recovery from a su
 ## Tools and topics
 
 Python, Local filesystem, Review workflow
-
-## Interview discussion
-
-How would you recover if an organization rule moved the wrong file?

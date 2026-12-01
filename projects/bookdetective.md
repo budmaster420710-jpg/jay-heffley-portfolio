@@ -1,5 +1,17 @@
 # BookDetective
 
+## Start here
+
+Try a fictional title by hand in the live app, then read the repeat-import test. [View the project page](bookdetective.html).
+
+## Why I built it
+
+I wanted one shelf for books I enter by hand and reading notes I can keep in my browser, with an optional Kindle import.
+
+## How I tested it
+
+With fictional files, I imported the same title twice and then tried an unrecognized folder. The live behavior could mark books Not seen even though the folder did not prove they were missing.
+
 **Status:** Live app; import fix in progress.
 
 ## What it does

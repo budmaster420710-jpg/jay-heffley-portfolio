@@ -16,6 +16,8 @@ The site uses static HTML and CSS. No build tools, runtime account, third-party 
 
 ## Start here
 
+The [Start Here route](index.html#start-here) gives a short video and a test or build log for each featured project. [Recorded demos](evidence.html) collects the independent videos and a few documented checks. Every project has a plain-language reason, a real use or test, and what changed.
+
 - [GC Field Estimator](projects/gc-field-estimator.html): started on a jobsite and built up through field use.
 - [PsychBot](projects/psychbot.html): the working local app and its reliability tests.
 - [Site health monitor](projects/usage-dashboard.html): checking sites and videos independently, with free-tier usage tracked separately.
@@ -41,3 +43,7 @@ The site uses static HTML and CSS. No build tools, runtime account, third-party 
 
 - [Reliability and security](projects/reliability.md)
 - [Public response-header smoke test](tools/check_public_headers.py)
+
+## Check a revision
+
+Run `python3 tools/check_portfolio.py` before publishing to check internal links and anchors, the project index, evidence files, and public monitor markers. This does not replace a live browser and media check.

@@ -1,12 +1,13 @@
 # Joker Command Center
 
+## Start here
+
+Read the write-and-read-back test. The project runs locally; there is no public dispatcher. [View the project page](joker-command-center.html).
+
 **Status:** Local experiment
 
 A local workspace for coordinating AI-assisted tasks and reviewing what each step produced.
 
-## Where to start
-1. Read the design notes.
-2. For an interview, show a reversible example using dummy inputs and talk through its review points.
 
 ## Why I built it
 
@@ -49,7 +50,3 @@ Test several reversible dummy jobs, including a failed one and a rejected propos
 ## Tools and topics
 
 Python, Ollama, Task routing
-
-## Interview discussion
-
-What evidence would convince you that an automated task actually finished?

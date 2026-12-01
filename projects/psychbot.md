@@ -1,5 +1,9 @@
 # PsychBot | Mac desktop app
 
+## Start here
+
+Watch the save and reopen flow, then compare the repeat-send test with the knowledge check. [View the project page](psychbot.html).
+
 PsychBot is a local chat and relaxation project built with Python, Tkinter, Ollama and local audio tools. It is not a medical device, clinician, or crisis service.
 
 ## Why I built it

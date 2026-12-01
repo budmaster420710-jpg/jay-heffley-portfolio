@@ -1,12 +1,13 @@
 # Hollowmouth Studios
 
+## Start here
+
+Read the shot-by-shot recovery story, then visit the public companion site for the world it’s based on. [View the project page](hollowmouth-studios.html).
+
 **Status:** Production in progress
 
 Turn a written world into character and animation assets for a pilot concept.
 
-## Where to start
-1. Read the project page for its production scope.
-2. Open the companion website for the published creative context.
 
 ## Why I built it
 
@@ -45,9 +46,6 @@ Review motion, rigging and shot continuity before making a longer cut. Publish o
 
 Blender, Character production, Animation
 
-## Interview discussion
-
-What would make a character handoff usable by another person on the project?
 
 ## Links
 

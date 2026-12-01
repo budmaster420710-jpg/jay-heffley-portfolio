@@ -1,12 +1,13 @@
 # Flooring Helper
 
+## Start here
+
+Read the room replacement test, then open GC Field Estimator to see what the project became. [View the project page](flooring-helper.html).
+
 **Status:** Earlier prototype
 
 An earlier estimating experiment focused on turning flooring measurements into a purchasing quantity.
 
-## Where to start
-1. Read the prototype notes.
-2. To try the current related workflow, open GC Field Estimator, choose Flooring and use a fictional measurement.
 
 ## Why I built it
 
@@ -50,9 +51,6 @@ Compare accepted measurements with a tape on real iPhone and Android hardware be
 
 Estimating prototype, Web app, Trade quantities
 
-## Interview discussion
-
-Why are measured square feet and the number of packages different?
 
 ## Links
 

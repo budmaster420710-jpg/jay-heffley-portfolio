@@ -1,12 +1,17 @@
 # This Portfolio
 
+## Start here
+
+Go to Start Here, pick a project and follow a recorded demo or a documented test. [View the project page](portfolio.html).
+
+## Why I built it
+
+A list of projects wasn’t enough. I wanted someone to see what I built without needing my Mac, a sign-in or a private repo.
+
 **Status:** Live site
 
 A small, fast project notebook that lets an interviewer get to the real work.
 
-## Where to start
-1. Start on the homepage, then choose a project.
-2. Open a README or play the recording. A written description is available for recorded demos.
 
 ## The problem
 
@@ -50,9 +55,6 @@ Add new proof as projects change. A recording should have a date and a clear lab
 
 HTML/CSS, Accessible navigation, Static publishing
 
-## Interview discussion
-
-How do you make it obvious which parts of a project are live, tested, or still being built?
 
 ## Links
 

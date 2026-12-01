@@ -1,13 +1,17 @@
 # Hollowmouth House
 
+## Start here
+
+Open the story and follow it into the character and music sections, or watch the recording. [View the project page](hollowmouth-house.html).
+
+## Why I built it
+
+I wanted readers to be able to find the world, its characters and its music in one place.
+
 **Status:** Live website
 
 Give readers one place to discover the story, its characters, and the music that goes with it.
 
-## Where to start
-1. Open Hollowmouth House.
-2. Read the story introduction, then open the character and music sections.
-3. Use the prerecorded demo below if the live host is temporarily unavailable.
 
 ## The problem
 
@@ -51,9 +55,6 @@ The public signup is labeled coming soon. I’m keeping the interview demo on th
 
 Web development, Creative publishing, Render
 
-## Interview discussion
-
-How do you organize several media types so that each has a clear place in the reader journey?
 
 ## Links
 

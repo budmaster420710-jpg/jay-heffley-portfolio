@@ -1,12 +1,13 @@
 # Suno Producer
 
+## Start here
+
+Watch the archived build to see how song structure and production notes fit together. [View the project page](suno-producer.html).
+
 **Status:** Prototype · old link retired
 
 A music-writing workspace for developing a song idea into structured lyrics and a production prompt.
 
-## Where to start
-1. Review the project notes and, if available, the recording identified as an earlier build.
-2. For a technical walkthrough, use a new fictional song rather than private drafts.
 
 ## Why I built it
 
@@ -50,9 +51,6 @@ Separate the music workspace from the author site if I bring it back. A fresh de
 
 JavaScript, Prompt workflows, Web interface
 
-## Interview discussion
-
-How do you give a creative user control instead of locking them into a magic button?
 
 ## Links
 
