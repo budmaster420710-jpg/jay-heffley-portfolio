@@ -171,6 +171,10 @@
     {
       "path": "/media/security-debugging-walkthrough.mp4",
       "name": "Portfolio · Security debugging walkthrough"
+    },
+    {
+      "path": "/media/gc-field-estimator-current.mp4",
+      "name": "Portfolio · current GC Field Estimator walkthrough"
     }
   ]
 }

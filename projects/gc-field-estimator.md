@@ -25,9 +25,13 @@ Keep jobs in the browser so the workflow does not depend on a login or a network
 
 I use the estimator on my own jobs. Separately, the prerecorded walkthrough shows a sample drywall estimate in the real app. The PDF and accountant CSV both totaled $135.95 on that sample; it is a test result, not a measure of time saved.
 
+## Backup transfer proof
+
+Jobs belong to the browser and site address where they were saved. In a two-address Chromium test, a second address started empty. Restoring an encrypted backup brought over a fictional drywall job, its draft, a $16.98 dated reference and a $20.00 manual unit price. Both addresses still showed the same job after reload. The PDF showed $251.96; the totals-only CSV agreed to the cent but had extra decimal digits, which remains an export formatting fix. A separate browser test verified that wrong-password, damaged-file, and canceled restores left destination jobs alone. This was a test, not a live migration or recorded time savings.
+
 ## Known limits
 
-Photo measurements are approximate and should be checked in the field. Checked material prices are entered manually; retailer checkout and live pricing are not connected. Apple RoomPlan file import is supported; direct Apple LiDAR scanning is not shipped in the web app.
+Photo measurements are approximate and should be checked in the field. Use manually checked prices or accept a dated reference for a matching material. References aren’t live prices, and retailer checkout is not connected. Apple RoomPlan file import is supported; direct Apple LiDAR scanning is not shipped in the web app.
 
 ## What went wrong and what changed
 
@@ -61,4 +65,5 @@ JavaScript, PWA / service worker, Browser storage, Cloudflare Pages, Render
 
 - [Open GC Field Estimator on Cloudflare](https://gc-field-estimator.pages.dev/)
 - [Open GC Field Estimator on Render](https://gc-field-estimator.onrender.com/)
-- [Prerecorded demonstration](../media/gc-field-estimator.mp4)
+- [Current walkthrough (3:24)](gc-field-estimator.html#latest-demo)
+- [Earlier workbench recording (4:03)](gc-field-estimator.html#demo)

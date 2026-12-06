@@ -19,7 +19,7 @@ The site uses static HTML and CSS. No build tools, runtime account, third-party 
 The [Start Here route](index.html#start-here) gives a short video and a test or build log for each featured project. [Recorded demos](evidence.html) collects the independent videos and a few documented checks. Every project has a plain-language reason, a real use or test, and what changed.
 
 - [GC Field Estimator](projects/gc-field-estimator.html): started on a jobsite and built up through field use.
-- [PsychBot](projects/psychbot.html): the working local app and its reliability tests.
+- [Joker Security Center](projects/joker-command-center.html#security-center): one-button Mac diagnostics and what the private preview actually passed.
 - [Site health monitor](projects/usage-dashboard.html): checking sites and videos independently, with free-tier usage tracked separately.
 
 ## Project READMEs
@@ -31,7 +31,7 @@ The [Start Here route](index.html#start-here) gives a short video and a test or 
 - [GC Room Evaluator](projects/gc-room-evaluator.md) — iOS source prototype
 - [Suno Producer](projects/suno-producer.md) — Prototype · old link retired
 - [Flooring Helper](projects/flooring-helper.md) — Earlier prototype
-- [Joker Command Center](projects/joker-command-center.md) — Local experiment
+- [Joker Command Center](projects/joker-command-center.md) — Private Mac preview
 - [Hollowmouth Studios](projects/hollowmouth-studios.md) — Production in progress
 - [Country Info Card](projects/country-info-card.md) — Coursework
 - [Usage & Site Health Dashboard](projects/usage-dashboard.md) — Local operator tool

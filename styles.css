@@ -55,3 +55,6 @@ body{line-height:1.66}
 @media print{.hero-proof,.case-start{background:#fff;box-shadow:none}.case-start dt,.case-start dd,.route-number,.reading-route p,.project-copy p,.nav a,.readme-header h1+p,.route-note,.section-intro p:not(.eyebrow){color:#111}}
 .case-entry{gap:0 .9rem;margin-top:.35rem}
 .case-entry .text-link{font-weight:650}
+
+.proof-panel{border-inline-start:3px solid var(--green);padding-inline-start:clamp(.85rem,3vw,1.6rem)}
+.proof-panel :is(ol,ul) li+li{margin-block-start:.55rem}
