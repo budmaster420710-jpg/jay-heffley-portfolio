@@ -15,7 +15,8 @@ The current private Mac preview opens on **Check this Mac**. The read-only resul
 
 - The updated desktop shortcut, real Mac check, summary, details, and return to the simple screen passed on one Mac.
 - On the preceding preview, Stop ended the dedicated helper without saving a draft. ClamAV and YARA-X detected their harmless samples and did not flag the ordinary control.
-- A native folder test alerted on a burst of fictional changes; a repeat in the packaged app ended before its result. Packaged cadence is not yet verified.
+- Packaged 18D (revision 13) grouped eight fictional renames into one review alert in a 30.33-second sample. After Pause, one additional rename left the original alert and sample unchanged for 32 seconds. [See the silent demonstration](joker-command-center.html#folder-watch-demo).
+- A relocated copy passed local signature verification and 74 offline checks from an empty test home on the same Mac. A clean Mac installation is still unverified.
 
 This is not a public installer, whole-Mac antivirus, or verified Windows or mobile product.
 
@@ -53,7 +54,7 @@ No public installer or live job dispatch is provided. Local-only capabilities ar
 
 ## What I’m still solving
 
-Repeat the packaged folder test and check a clean Mac installation before expanding the pilot.
+Check installation on a clean Mac or fresh macOS guest before expanding the pilot. Folder watch is opt-in, works only while Joker is open, and checks direct file metadata. It does not identify malware.
 
 **Skills:** Human approval gates · read-back verification · isolated prototypes
 
