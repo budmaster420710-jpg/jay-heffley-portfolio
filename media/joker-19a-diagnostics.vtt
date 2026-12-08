@@ -1,0 +1,13 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:05.900
+Joker 19A opens idle on one Mac.
+No Mac scan or model job starts automatically.
+
+00:00:06.000 --> 00:00:13.900
+In the first build the scrolling log hid these buttons.
+The final build keeps them above the log.
+
+00:00:14.000 --> 00:00:25.900
+Resource and activity checks report their own results.
+The screen explicitly says that neither engine scanned a file.

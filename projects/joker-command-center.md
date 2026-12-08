@@ -20,6 +20,14 @@ The current private Mac preview opens on **Check this Mac**. The read-only resul
 
 This is not a public installer, whole-Mac antivirus, or verified Windows or mobile product.
 
+## 19A: diagnostics and controlled recovery
+
+The private preview distinguishes checking a bundled dependency from running a scan. It checks local activity records and can back up or restore one display preference with explicit permission, authentication, and read-back. It does not change security settings or automatically restart a monitor.
+
+The first 19A package hid its Diagnostics button under an expanding log. The rebuild puts the controls above the log; they were visible and usable in the signed Desktop package. On the development Mac, that package passed 74 offline checks, 11 native worker checks and five scanner fixtures. These fixtures do not prove comprehensive detection.
+
+A clean macOS installation, actual sleep/wake, and extended packaged monitoring remain open. [Watch the silent, captioned diagnostics recap](joker-command-center.html#diagnostics-19a).
+
 ## Why I built it
 
 I wanted a controller for the language models I use on my Mac. I wanted help with coding and organizing files, but I didn't want a model deciding on its own what to run or move. The point of Joker Command Center is to make each proposed step visible, reviewable and easier to stop.
