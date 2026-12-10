@@ -1,0 +1,28 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:06.594
+Jay built Suno Producer to keep a song’s words, structure, and sound in one place.
+
+00:00:06.594 --> 00:00:15.577
+The old public link no longer opened the studio. The October 20 backup still had the interface and the project tools.
+
+00:00:15.577 --> 00:00:22.559
+The original relied on a remote service for drafting. This release builds the prompt right in the browser.
+
+00:00:22.559 --> 00:00:31.254
+For the test, I used a fictional late-night train song, a trip-hop sound direction, and two fictional lyric lines.
+
+00:00:31.254 --> 00:00:39.741
+The app made a separate style prompt and kept both authored lines unchanged. Neither field exceeded its character budget.
+
+00:00:39.741 --> 00:00:47.779
+I saved the test project, reloaded the page, and opened it again. The same song idea was still there.
+
+00:00:47.779 --> 00:00:56.506
+Five automated checks passed. I then confirmed that GitHub had the same initial recovery commit I’d tested locally.
+
+00:00:56.506 --> 00:01:06.512
+Render now serves version two at its own address. I ran the same fictional song on the live site and checked that saving and reopening still worked.
+
+00:01:06.512 --> 00:01:14.599
+Suno Producer 2 is a writing tool. You review and copy the text yourself. It does not generate audio.

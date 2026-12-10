@@ -4,7 +4,7 @@
 
 Watch the archived build to see how song structure and production notes fit together. [View the project page](suno-producer.html).
 
-**Status:** Prototype · old link retired
+**Status:** [Suno Producer 2 is live on Render](https://suno-producer-2.onrender.com/)
 
 A music-writing workspace for developing a song idea into structured lyrics and a production prompt.
 
@@ -43,7 +43,7 @@ Hosted music generation and direct Suno integration are not claimed.
 
 ## What I’m still solving
 
-Separate the music workspace from the author site if I bring it back. A fresh deployment and a non-destructive test are needed before calling it live again.
+The AI-assisted recovery brought the prompt workspace back on its own Render site, separate from Hollowmouth. The hosted AI drafting backend and direct Suno integration remain outside this release.
 
 **Skills:** Version recovery · isolated testing · honest release labels
 
@@ -54,4 +54,5 @@ JavaScript, Prompt workflows, Web interface
 
 ## Links
 
-- [Prerecorded demonstration](../media/suno-producer.mp4)
+- [Recovery and verification walkthrough](suno-producer.html#recovery)
+- [Archived local demonstration](../media/suno-producer.mp4)
