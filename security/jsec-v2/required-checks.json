@@ -1,0 +1,19 @@
+{
+  "schema": "jsec-project-required-checks-v1",
+  "project": "jay-heffley-portfolio",
+  "profile": "static-media",
+  "required_check_ids": [
+    "source",
+    "dependency",
+    "secret",
+    "artifact",
+    "behavior",
+    "hosted-staging",
+    "rollback",
+    "browser-csp",
+    "publish-assets",
+    "media-fallback"
+  ],
+  "owner_policy_status": "NOT_PROVISIONED",
+  "production_state": "BLOCKED_PENDING_PROTECTED_RUNNER"
+}
